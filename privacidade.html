@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidade · Chutei</title>
+<meta name="description" content="Política de privacidade do Chutei: o que fica no aparelho, o que sai (anúncios e compras), bases legais e direitos (RGPD e LGPD).">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F2F5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121015">
+<meta name="robots" content="index, follow">
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{color-scheme:light dark;
+--serif:"Instrument Serif","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+--sans:"Hanken Grotesk","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+--h-weight:400;--wm-track:0;
+--bg:#F4F2F5;--ink:#16131A;--muted:#5F5866;--line:rgba(22,19,26,.10);
+--card:#FFFFFF;--card-solid:#FFFFFF;--chip:rgba(22,19,26,.05);
+--pill:#16131A;--pill-ink:#FFFFFF;--link:#16131A;--focus:#FF2D87;--accent-line:rgba(255,45,135,.55);
+--ph-bg:#FFE0EE;--ph-ink:#8A0040;--pink:#FF2D87}
+body{background:radial-gradient(90% 40% at 100% 0%,rgba(255,45,135,.10),transparent 60%),radial-gradient(80% 40% at 0% 0%,rgba(255,212,59,.12),transparent 60%),var(--bg);background-attachment:fixed}
+a{text-decoration-color:var(--pink)}
+.wordmark{font-style:italic}
+.wordmark .i{position:relative;display:inline-block}
+.wordmark .i::after{content:"";position:absolute;left:50%;top:.02em;width:.19em;height:.19em;border-radius:50%;background:var(--pink);transform:translateX(-25%)}
+@media (prefers-color-scheme:dark){
+:root{--bg:#121015;--ink:#F4F2F5;--muted:#B1AAB8;--line:rgba(244,242,245,.12);
+--card:#1D1A21;--card-solid:#1D1A21;--chip:rgba(244,242,245,.06);
+--pill:#F4F2F5;--pill-ink:#16131A;--link:#F4F2F5;--focus:#FF5A9F;--accent-line:rgba(255,90,159,.6);
+--ph-bg:rgba(255,45,135,.22);--ph-ink:#FFC2DC;--pink:#FF5A9F}
+body{background:radial-gradient(90% 40% at 100% 0%,rgba(255,45,135,.14),transparent 60%),var(--bg);background-attachment:fixed}
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card-solid);color:var(--ink);padding:8px 14px;border-radius:999px;z-index:10}
+.skip:focus{left:16px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 16px}
+header.top{padding:28px 0 8px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wordmark{font-family:var(--serif);font-size:30px;line-height:1;color:var(--ink);text-decoration:none;letter-spacing:var(--wm-track)}
+nav.pages{display:flex;gap:6px;flex-wrap:wrap}
+nav.pages a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;font-size:15px;text-decoration:none;color:var(--ink);background:var(--chip);border:1px solid var(--line)}
+nav.pages a[aria-current=page]{background:var(--pill);color:var(--pill-ink);border-color:var(--pill)}
+main{padding:24px 0 8px}
+h1{font-family:var(--serif);font-weight:var(--h-weight);font-size:clamp(34px,8vw,52px);line-height:1.08;margin:12px 0 10px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:var(--h-weight);font-size:clamp(24px,5.4vw,30px);line-height:1.2;margin:44px 0 10px;scroll-margin-top:16px}
+h3{font-size:17px;margin:24px 0 6px;font-weight:600}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:22px}
+li{margin:0 0 6px}
+.lead{font-size:19px;color:var(--muted);margin-bottom:18px}
+.meta{font-size:14px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px 20px 8px;margin:18px 0}
+.card h2,.card h3{margin-top:0}
+.contact{border-color:var(--accent-line)}
+.contact dl{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.contact dt{color:var(--muted);font-size:15px}
+.contact dd{margin:0;font-weight:600}
+.ph{background:var(--ph-bg);color:var(--ph-ink);padding:1px 6px;border-radius:6px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;font-weight:600}
+.toc ol{columns:2 15rem;column-gap:24px;padding-left:20px;margin:0 0 12px}
+.toc li{break-inside:avoid}
+.tablewrap{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:18px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:34rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--chip)}
+tr:last-child td{border-bottom:0}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style-position:outside}
+details>*:not(summary){margin-top:10px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--muted);margin-right:6px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));margin:20px 0}
+.grid a.card{display:block;text-decoration:none;color:var(--ink);padding:20px;margin:0}
+.grid a.card strong{display:block;font-family:var(--serif);font-weight:var(--h-weight);font-size:24px;margin-bottom:4px}
+.grid a.card span{color:var(--muted);font-size:15px}
+footer{padding:28px 0 44px;margin-top:36px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
+@media (prefers-reduced-motion:no-preference){a,nav.pages a{transition:background-color .15s,color .15s}}
+@media print{body{background:#fff;color:#000}nav.pages,.skip{display:none}.card{border-color:#999}a{color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="wrap">
+<header class="top">
+  <div class="brand">
+    <a class="wordmark" href="legal.html" aria-label="Chutei: documentos">Chute<span class="i">ı</span></a>
+    <nav class="pages" aria-label="Documentos"><a href="privacidade.html" aria-current="page">Privacidade</a><a href="termos.html">Termos</a><a href="suporte.html">Suporte</a></nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<h1>Política de privacidade</h1>
+<p class="lead">Esta página explica como o Chutei, app de palpites de fã sobre realities, feito para entretenimento, trata os seus dados. Versão curta: o que você digita no app fica no seu aparelho. Saem do aparelho só os dados que os parceiros de anúncio e de compras precisam, descritos aqui.</p>
+<p class="meta">Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time> · Em vigor a partir desta data.</p>
+
+<section class="card contact" id="contato" aria-labelledby="contato-t">
+  <h2 id="contato-t">Responsável e contato</h2>
+  <!-- DADOS DO RESPONSÁVEL: preencha os três campos abaixo (o mesmo texto aparece só aqui nesta página). -->
+  <dl>
+    <dt>Responsável</dt><dd><span class="ph">[NOME LEGAL]</span>, trabalhador independente</dd>
+    <dt>Local</dt><dd><span class="ph">[CIDADE, PAÍS]</span></dd>
+    <dt>E-mail</dt><dd><a href="mailto:[EMAIL DE CONTATO]"><span class="ph">[EMAIL DE CONTATO]</span></a></dd>
+  </dl>
+  <p>O Chutei é feito e mantido por uma pessoa só, não por uma empresa. É ela que responde pelo app e pelos dados descritos aqui. Quando esta página fala em “e-mail de contato”, é o endereço acima.</p>
+</section>
+
+<section class="card" aria-labelledby="fa-t">
+  <h3 id="fa-t">App de fã, sem dinheiro envolvido</h3>
+  <p>O Chutei é um app de fã independente, <strong>sem ligação com emissoras</strong>, produtoras, plataformas ou com os programas citados. Os nomes de programas e participantes pertencem aos seus donos.</p>
+  <p>O app <strong>nunca cobra entrada, guarda, transfere ou paga dinheiro</strong> ou prêmio. Por isso, ele não pede nem trata dados bancários ou de pagamento (a assinatura opcional é cobrada pela Apple ou pelo Google, veja a seção 2).</p>
+</section>
+<nav class="card toc" aria-labelledby="toc-t">
+  <h2 id="toc-t" style="font-size:20px">Nesta página</h2>
+  <ol>
+    <li><a href="#contato">Responsável e contato</a></li>
+    <li><a href="#aparelho">O que fica só no seu aparelho</a></li>
+    <li><a href="#sai">O que sai do aparelho</a></li>
+    <li><a href="#bases">Finalidades e bases legais</a></li>
+    <li><a href="#destinatarios">Destinatários e transferência</a></li>
+    <li><a href="#retencao">Retenção e exclusão</a></li>
+    <li><a href="#direitos">Seus direitos</a></li>
+    <li><a href="#idade">Crianças e idade mínima</a></li>
+    <li><a href="#mudancas">Mudanças nesta política</a></li>
+  </ol>
+</nav>
+
+<h2 id="aparelho">1. O que fica só no seu aparelho</h2>
+<p>O Chutei <strong>não tem conta de usuário nem servidor próprio</strong>. Os dados abaixo ficam guardados só no armazenamento do app no seu aparelho (ou no armazenamento do navegador, na versão web). <strong>O responsável pelo app não recebe, não vê e não guarda cópia desses dados.</strong></p>
+<ul>
+<li><strong>Perfil:</strong> o apelido e a cor do avatar que você escolher e os realities que você segue.</li>
+<li><strong>Palpites e placar:</strong> seus palpites, pontos, acertos, sequências e histórico.</li>
+<li><strong>Ligas:</strong> as ligas que você criou ou em que entrou, com nome e código. Nesta versão, as ligas e os rankings funcionam no próprio aparelho; não existe servidor que guarde ligas.</li>
+<li><strong>Preferências:</strong> por exemplo, se você quer receber avisos.</li>
+<li><strong>Registro de uso local:</strong> os últimos 200 eventos de uso do app (por exemplo “abriu a rodada”), guardados só para diagnóstico no próprio aparelho. Não são enviados a ninguém.</li>
+<li><strong>Situação do Plus</strong> no aparelho.</li>
+</ul>
+<p>O Chutei <strong>não usa a sua localização</strong> (GPS) e não pede essa permissão.</p>
+<p><strong>Avisos:</strong> nesta versão, o Chutei guarda só a sua preferência (quer ou não quer avisos). Ele não registra o aparelho num servidor de notificações. Se um dia passar a enviar notificações por servidor, esta política será atualizada antes.</p>
+<p><strong>Quando você compartilha:</strong> os cards e textos que você compartilha vão pelo menu de compartilhar do sistema, para o app e as pessoas que você escolher. O Chutei não recebe uma cópia.</p>
+<p>Como esses dados não saem do aparelho, eles não ficam com o responsável pelo app. Quem controla é você: dá para apagar tudo a qualquer momento (seção 5).</p>
+
+<h2 id="sai">2. O que sai do aparelho</h2>
+<p>Saem do aparelho apenas os dados tratados pelos serviços de terceiros abaixo, que existem nos apps para iPhone e Android. A versão web não tem anúncios do AdMob nem compras.</p>
+
+<h3>Anúncios: Google AdMob</h3>
+<p>A versão grátis mostra anúncios do Google AdMob, incluindo anúncios premiados que você escolhe assistir. O SDK do Google pode coletar:</p>
+<ul>
+<li>o <strong>identificador de publicidade</strong> do aparelho (no iPhone, só se você permitir o rastreamento; no Android, o ID de publicidade, que você pode apagar nos ajustes);</li>
+<li>o <strong>endereço IP</strong> e, a partir dele, uma localização aproximada (país, região ou cidade);</li>
+<li><strong>informações do aparelho e do app</strong> (modelo, sistema, idioma, versão do app);</li>
+<li><strong>dados de uso e de diagnóstico</strong> ligados aos anúncios (anúncios exibidos e tocados, desempenho, falhas do SDK).</li>
+</ul>
+<p><strong>Anúncio personalizado só com consentimento.</strong> No Espaço Econômico Europeu, no Reino Unido e na Suíça, o app mostra o formulário de consentimento do Google (UMP) antes de pedir anúncios. No iPhone, o app pergunta se você permite o rastreamento (App Tracking Transparency). Sem o seu consentimento, os anúncios são não personalizados ou limitados. Você pode mudar a escolha a qualquer momento (seção 6).</p>
+<p>Com o Plus, o app deixa de exibir anúncios.</p>
+
+<h3>Compras e assinatura: Apple, Google e RevenueCat</h3>
+<ul>
+<li>O pagamento é feito e cobrado pela <strong>Apple</strong> (App Store) ou pelo <strong>Google</strong> (Google Play), na sua conta da loja. O Chutei nunca vê o seu cartão nem outros dados de pagamento.</li>
+<li>Para saber se o Plus (ou uma compra avulsa) está ativo e para restaurar compras, o app usa a <strong>RevenueCat</strong>. Ela recebe: um <strong>identificador anônimo do app</strong> (gerado ao acaso, sem nome nem e-mail), os dados da compra (produto, preço, moeda, país da loja, datas de compra e renovação, situação da assinatura e o recibo ou token da loja) e dados técnicos (versão do app e do sistema, endereço IP).</li>
+<li>As lojas enviam ao responsável pelo app relatórios de vendas, que servem para fins contábeis e fiscais.</li>
+</ul>
+
+<h3>Este site</h3>
+<p>Estas páginas e a versão web do app ficam no Expo Hosting (650 Industries, Inc., EUA), que usa a Cloudflare. Para entregar as páginas e proteger o serviço, esses provedores tratam o endereço IP e os dados técnicos do navegador. Este site não usa cookies nem ferramentas de estatística.</p>
+
+<h3>O que o Chutei não faz</h3>
+<ul>
+<li>Não vende seus dados.</li>
+<li>Não usa ferramentas de estatística ou de rastreamento além do SDK de anúncios descrito acima.</li>
+<li>Não envia o que você digita (nome, nascimento, palpites, ligas) para nenhum servidor.</li>
+</ul>
+
+<h2 id="bases">3. Finalidades e bases legais</h2>
+<p>Bases legais segundo o RGPD (Regulamento Geral sobre a Proteção de Dados, UE) e a LGPD (Lei Geral de Proteção de Dados, Brasil).</p>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Finalidade</th><th scope="col">Dados</th><th scope="col">RGPD</th><th scope="col">LGPD</th></tr></thead>
+<tbody>
+<tr><td>Mostrar anúncios personalizados</td><td>ID de publicidade, IP, dados de uso dos anúncios</td><td>Consentimento (art. 6.º, n.º 1, a)</td><td>Consentimento (art. 7º, I)</td></tr>
+<tr><td>Mostrar anúncios não personalizados, medir anúncios e evitar fraude</td><td>IP, dados do aparelho, interações com anúncios</td><td>Interesse legítimo em manter o app grátis (art. 6.º, n.º 1, f); consentimento onde a lei o exige para acessar o aparelho</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+<tr><td>Vender e validar a assinatura ou compras, restaurar compras</td><td>Dados da compra, ID anônimo</td><td>Execução de contrato (art. 6.º, n.º 1, b)</td><td>Execução de contrato (art. 7º, V)</td></tr>
+<tr><td>Cumprir obrigações fiscais e contábeis</td><td>Relatórios de vendas das lojas</td><td>Obrigação legal (art. 6.º, n.º 1, c)</td><td>Obrigação legal (art. 7º, II)</td></tr>
+<tr><td>Responder ao seu contato e aos pedidos de direitos</td><td>Seu e-mail e o que você escrever</td><td>Interesse legítimo (art. 6.º, n.º 1, f) e obrigação legal (art. 6.º, n.º 1, c)</td><td>Legítimo interesse (art. 7º, IX) e obrigação legal (art. 7º, II)</td></tr>
+<tr><td>Entregar este site com segurança</td><td>IP e dados técnicos do navegador</td><td>Interesse legítimo (art. 6.º, n.º 1, f)</td><td>Legítimo interesse (art. 7º, IX)</td></tr>
+</tbody></table></div>
+<p>Os dados que ficam só no aparelho (seção 1) não são tratados pelo responsável pelo app. Eles servem apenas para o app funcionar para você.</p>
+
+<h2 id="destinatarios">4. Destinatários e transferência para fora do país</h2>
+<ul>
+<li><strong>Google</strong> (Google Ireland Limited e Google LLC): anúncios (AdMob) e, no Android, pagamentos do Google Play. O Google trata esses dados também como responsável independente. Veja a <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" rel="noopener">como o Google usa dados de apps parceiros</a>.</li>
+<li><strong>Apple</strong> (Apple Distribution International Ltd. e Apple Inc.): pagamentos na App Store e a permissão de rastreamento no iPhone, como responsável independente. Veja a <a href="https://www.apple.com/br/legal/privacy/" rel="noopener">Política de Privacidade da Apple</a>.</li>
+<li><strong>RevenueCat, Inc.</strong> (EUA): gestão das compras, em nome do responsável pelo app. Veja a <a href="https://www.revenuecat.com/privacy/" rel="noopener">política da RevenueCat</a>.</li>
+<li><strong>Expo</strong> (650 Industries, Inc., EUA) e Cloudflare: hospedagem deste site e da versão web. Veja a <a href="https://expo.dev/privacy" rel="noopener">política da Expo</a>.</li>
+<li>Autoridades públicas, só quando a lei obrigar.</li>
+</ul>
+<p><strong>Transferência internacional:</strong> esses provedores podem tratar dados nos <strong>Estados Unidos</strong> e em outros países. A transferência se apoia nos mecanismos previstos no RGPD (capítulo V) e na LGPD (art. 33), como o Quadro de Privacidade de Dados UE-EUA, quando o destinatário é certificado, ou cláusulas contratuais-padrão.</p>
+
+<h2 id="retencao">5. Retenção e exclusão</h2>
+<ul>
+<li><strong>Dados no aparelho:</strong> ficam até você apagar. Use Perfil &gt; <strong>Zerar dados do app</strong>, que apaga perfil, palpites, pontos, ligas, preferências, registro de uso local e a situação do Plus guardada no aparelho. Desinstalar o app também apaga tudo. Na versão web, limpe os dados do site no navegador. Não existe cópia em outro lugar, então não dá para recuperar depois.</li>
+<li><strong>Google (anúncios) e Apple/Google (pagamentos):</strong> guardam os dados pelos prazos das suas próprias políticas. Você pode apagar ou redefinir o ID de publicidade e pedir a exclusão direto a eles (veja o <a href="suporte.html#excluir-dados">passo a passo</a>).</li>
+<li><strong>RevenueCat:</strong> os dados da compra ficam enquanto forem necessários para manter a assinatura e restaurar compras. Você pode pedir a exclusão pelo e-mail de contato; o pedido é repassado à RevenueCat.</li>
+<li><strong>E-mails de suporte:</strong> ficam pelo tempo necessário para resolver o assunto e, depois, por até 12 meses, salvo obrigação legal de guardar por mais tempo.</li>
+<li><strong>Registros de vendas:</strong> pelo prazo exigido pela lei fiscal e contábil.</li>
+</ul>
+<p>Apagar os dados <strong>não cancela a assinatura</strong>. Para cancelar, veja o <a href="suporte.html#cancelar">Suporte</a>.</p>
+
+<h2 id="direitos">6. Seus direitos</h2>
+<p>Você pode pedir <strong>confirmação e acesso</strong> aos seus dados, <strong>correção</strong>, <strong>exclusão</strong>, <strong>limitação</strong>, <strong>portabilidade</strong>, <strong>oposição</strong> ao tratamento por interesse legítimo, informação sobre com quem os dados foram compartilhados e <strong>revogar o consentimento</strong> a qualquer momento, sem afetar o que foi feito antes.</p>
+<ul>
+<li><strong>Dados no aparelho:</strong> você mesmo vê, edita e apaga no app.</li>
+<li><strong>Anúncios:</strong> mude o consentimento pela opção de privacidade de anúncios no Perfil do app (ela aparece onde a lei exige, como na União Europeia). No iPhone, use Ajustes &gt; Privacidade e Segurança &gt; Rastreamento. No Android, apague o ID de publicidade em Configurações &gt; Google &gt; Anúncios (ou Configurações &gt; Privacidade &gt; Anúncios).</li>
+<li><strong>Outros pedidos:</strong> escreva para o e-mail de contato. Como não há conta, para achar uma compra na RevenueCat é preciso o número do pedido do recibo da loja (Apple: começa com “M”; Google Play: começa com “GPA.”). A resposta vem o quanto antes, dentro dos prazos legais (em regra, até 15 dias pela LGPD e até um mês pelo RGPD).</li>
+</ul>
+<p>Você também pode reclamar à autoridade de proteção de dados: em Portugal, a <a href="https://www.cnpd.pt/" rel="noopener">CNPD</a> (Comissão Nacional de Proteção de Dados); no Brasil, a <a href="https://www.gov.br/anpd/pt-br" rel="noopener">ANPD</a> (Autoridade Nacional de Proteção de Dados); ou a autoridade do país da União Europeia onde você mora.</p>
+
+<h2 id="idade">7. Crianças e idade mínima</h2>
+<p>O Chutei <strong>não é direcionado a crianças</strong> e é destinado a pessoas com <strong>13 anos ou mais</strong>. O app não coleta dados de propósito de menores dessa idade. Se você é mãe, pai ou responsável e acha que uma criança usou o app, use Perfil &gt; <strong>Zerar dados do app</strong> no aparelho e escreva para o e-mail de contato se precisar de ajuda com dados de terceiros.</p>
+
+<h2 id="mudancas">8. Mudanças nesta política</h2>
+<p>Se o app mudar o que faz com os dados (por exemplo, se passar a ter conta, servidor ou ligas online), esta página será atualizada antes, e a data abaixo muda. Mudanças importantes também serão avisadas no app.</p>
+<p class="meta">Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time> · Em vigor a partir desta data.</p>
+
+</main>
+<footer>
+  <nav aria-label="Rodapé"><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a><a href="suporte.html">Suporte</a><a href="legal.html">Todos os documentos</a></nav>
+  <p>Chutei · Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time></p>
+</footer>
+</div>
+</body>
+</html>

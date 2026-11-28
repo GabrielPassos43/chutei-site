@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suporte e exclusão de dados · Chutei</title>
+<meta name="description" content="Suporte do Chutei: restaurar compras, cancelar assinatura, preferências de anúncios e como excluir seus dados.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F2F5">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121015">
+<meta name="robots" content="index, follow">
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{color-scheme:light dark;
+--serif:"Instrument Serif","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+--sans:"Hanken Grotesk","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+--h-weight:400;--wm-track:0;
+--bg:#F4F2F5;--ink:#16131A;--muted:#5F5866;--line:rgba(22,19,26,.10);
+--card:#FFFFFF;--card-solid:#FFFFFF;--chip:rgba(22,19,26,.05);
+--pill:#16131A;--pill-ink:#FFFFFF;--link:#16131A;--focus:#FF2D87;--accent-line:rgba(255,45,135,.55);
+--ph-bg:#FFE0EE;--ph-ink:#8A0040;--pink:#FF2D87}
+body{background:radial-gradient(90% 40% at 100% 0%,rgba(255,45,135,.10),transparent 60%),radial-gradient(80% 40% at 0% 0%,rgba(255,212,59,.12),transparent 60%),var(--bg);background-attachment:fixed}
+a{text-decoration-color:var(--pink)}
+.wordmark{font-style:italic}
+.wordmark .i{position:relative;display:inline-block}
+.wordmark .i::after{content:"";position:absolute;left:50%;top:.02em;width:.19em;height:.19em;border-radius:50%;background:var(--pink);transform:translateX(-25%)}
+@media (prefers-color-scheme:dark){
+:root{--bg:#121015;--ink:#F4F2F5;--muted:#B1AAB8;--line:rgba(244,242,245,.12);
+--card:#1D1A21;--card-solid:#1D1A21;--chip:rgba(244,242,245,.06);
+--pill:#F4F2F5;--pill-ink:#16131A;--link:#F4F2F5;--focus:#FF5A9F;--accent-line:rgba(255,90,159,.6);
+--ph-bg:rgba(255,45,135,.22);--ph-ink:#FFC2DC;--pink:#FF5A9F}
+body{background:radial-gradient(90% 40% at 100% 0%,rgba(255,45,135,.14),transparent 60%),var(--bg);background-attachment:fixed}
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card-solid);color:var(--ink);padding:8px 14px;border-radius:999px;z-index:10}
+.skip:focus{left:16px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 16px}
+header.top{padding:28px 0 8px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wordmark{font-family:var(--serif);font-size:30px;line-height:1;color:var(--ink);text-decoration:none;letter-spacing:var(--wm-track)}
+nav.pages{display:flex;gap:6px;flex-wrap:wrap}
+nav.pages a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;font-size:15px;text-decoration:none;color:var(--ink);background:var(--chip);border:1px solid var(--line)}
+nav.pages a[aria-current=page]{background:var(--pill);color:var(--pill-ink);border-color:var(--pill)}
+main{padding:24px 0 8px}
+h1{font-family:var(--serif);font-weight:var(--h-weight);font-size:clamp(34px,8vw,52px);line-height:1.08;margin:12px 0 10px;letter-spacing:-.01em}
+h2{font-family:var(--serif);font-weight:var(--h-weight);font-size:clamp(24px,5.4vw,30px);line-height:1.2;margin:44px 0 10px;scroll-margin-top:16px}
+h3{font-size:17px;margin:24px 0 6px;font-weight:600}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:22px}
+li{margin:0 0 6px}
+.lead{font-size:19px;color:var(--muted);margin-bottom:18px}
+.meta{font-size:14px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px 20px 8px;margin:18px 0}
+.card h2,.card h3{margin-top:0}
+.contact{border-color:var(--accent-line)}
+.contact dl{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.contact dt{color:var(--muted);font-size:15px}
+.contact dd{margin:0;font-weight:600}
+.ph{background:var(--ph-bg);color:var(--ph-ink);padding:1px 6px;border-radius:6px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;font-weight:600}
+.toc ol{columns:2 15rem;column-gap:24px;padding-left:20px;margin:0 0 12px}
+.toc li{break-inside:avoid}
+.tablewrap{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:18px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:34rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--chip)}
+tr:last-child td{border-bottom:0}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style-position:outside}
+details>*:not(summary){margin-top:10px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--muted);margin-right:6px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));margin:20px 0}
+.grid a.card{display:block;text-decoration:none;color:var(--ink);padding:20px;margin:0}
+.grid a.card strong{display:block;font-family:var(--serif);font-weight:var(--h-weight);font-size:24px;margin-bottom:4px}
+.grid a.card span{color:var(--muted);font-size:15px}
+footer{padding:28px 0 44px;margin-top:36px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
+@media (prefers-reduced-motion:no-preference){a,nav.pages a{transition:background-color .15s,color .15s}}
+@media print{body{background:#fff;color:#000}nav.pages,.skip{display:none}.card{border-color:#999}a{color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="wrap">
+<header class="top">
+  <div class="brand">
+    <a class="wordmark" href="legal.html" aria-label="Chutei: documentos">Chute<span class="i">ı</span></a>
+    <nav class="pages" aria-label="Documentos"><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a><a href="suporte.html" aria-current="page">Suporte</a></nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<h1>Suporte e exclusão de dados</h1>
+<p class="lead">Ajuda com o Chutei: compras, assinatura, anúncios e como apagar os seus dados.</p>
+
+<section class="card contact" id="contato" aria-labelledby="contato-t">
+  <h2 id="contato-t">Responsável e contato</h2>
+  <!-- DADOS DO RESPONSÁVEL: preencha os três campos abaixo (o mesmo texto aparece só aqui nesta página). -->
+  <dl>
+    <dt>Responsável</dt><dd><span class="ph">[NOME LEGAL]</span>, trabalhador independente</dd>
+    <dt>Local</dt><dd><span class="ph">[CIDADE, PAÍS]</span></dd>
+    <dt>E-mail</dt><dd><a href="mailto:[EMAIL DE CONTATO]"><span class="ph">[EMAIL DE CONTATO]</span></a></dd>
+  </dl>
+  <p>O Chutei é feito e mantido por uma pessoa só, não por uma empresa. É ela que responde pelo app e pelos dados descritos aqui. Quando esta página fala em “e-mail de contato”, é o endereço acima. Para agilizar, conte qual é o aparelho (iPhone ou Android), a versão do sistema e o que aconteceu.</p>
+</section>
+
+<h2 id="perguntas">Perguntas frequentes</h2>
+<details id="restaurar"><summary>Como restauro minhas compras (troquei de celular ou reinstalei)?</summary>
+<p>Abra a tela do Plus no app e toque em <strong>“Restaurar compras”</strong>. Use a mesma conta da loja (Apple ID ou conta Google) com que você comprou. Os seus palpites, perfil e histórico <strong>não</strong> voltam, porque ficam só no aparelho antigo: o app não tem conta nem backup na nuvem.</p></details>
+<details id="cancelar"><summary>Como cancelo a assinatura?</summary>
+<p>A assinatura é cobrada pela loja, então o cancelamento é feito lá:</p>
+<ul>
+<li><strong>iPhone/iPad:</strong> Ajustes &gt; [seu nome] &gt; Assinaturas &gt; Chutei &gt; Cancelar Assinatura. Ou pelo site <a href="https://support.apple.com/pt-br/118428" rel="noopener">da Apple</a>.</li>
+<li><strong>Android:</strong> app Google Play &gt; ícone do perfil &gt; Pagamentos e assinaturas &gt; Assinaturas &gt; Chutei &gt; Cancelar assinatura. Ou em <a href="https://play.google.com/store/account/subscriptions" rel="noopener">play.google.com/store/account/subscriptions</a>.</li>
+</ul>
+<p>Cancele pelo menos 24 horas antes da renovação. Desinstalar o app ou apagar os dados <strong>não</strong> cancela. O Plus continua até o fim do período já pago.</p></details>
+<details id="reembolso"><summary>Como peço reembolso?</summary>
+<p>Quem decide e devolve o valor é a loja. Apple: <a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a>. Google Play: <a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR" rel="noopener">pedido de reembolso no Google Play</a>. Se tiver problema, escreva para o e-mail de contato.</p></details>
+<details id="anuncios"><summary>Como mudo minhas preferências de anúncios?</summary>
+<ul>
+<li><strong>No app:</strong> use a opção de privacidade de anúncios no Perfil para rever o seu consentimento. Ela aparece onde a lei exige, como na União Europeia.</li>
+<li><strong>iPhone:</strong> Ajustes &gt; Privacidade e Segurança &gt; Rastreamento, e desligue para o Chutei. Sem essa permissão, o app não usa o identificador de publicidade.</li>
+<li><strong>Android:</strong> Configurações &gt; Google &gt; Anúncios (em alguns aparelhos, Configurações &gt; Privacidade &gt; Anúncios) &gt; Excluir ID de publicidade.</li>
+<li><strong>Google:</strong> você também pode ajustar os anúncios em <a href="https://myadcenter.google.com/" rel="noopener">Minha Central de Anúncios</a>.</li>
+<li>Com o Plus, o app deixa de exibir anúncios.</li>
+</ul></details>
+
+<details><summary>O Chutei é ligado à emissora ou ao programa?</summary>
+<p>Não. É um app de fã independente, sem ligação com emissoras, produtoras ou plataformas. Os palpites não são votação oficial.</p></details>
+<details><summary>Dá para apostar dinheiro no Chutei?</summary>
+<p>Não. O app nunca cobra entrada, guarda ou paga dinheiro ou prêmio. Pontos não valem dinheiro. Se amigos combinarem algo entre si, é só entre eles. Veja os <a href="termos.html#o-que-e">Termos</a>.</p></details>
+<details><summary>Um horário, elenco ou resultado está errado.</summary>
+<p>Avise pelo e-mail de contato, com o nome do reality e o que está errado. Alguns elencos aparecem como “ilustrativos” até sair a lista oficial.</p></details>
+
+<h2 id="excluir-dados">Como excluir os seus dados</h2>
+<p>O Chutei não tem conta de usuário. Os seus dados ficam no aparelho, e alguns dados técnicos ficam com os parceiros de anúncio e de compras. Para apagar tudo:</p>
+<ol>
+<li><strong>No app:</strong> abra Perfil &gt; <strong>Zerar dados do app</strong> e confirme. Isso apaga perfil, palpites, pontos, ligas, preferências, registro de uso local e a situação do Plus guardada no aparelho. Não dá para desfazer.</li>
+<li><strong>Desinstale o app</strong>, o que apaga o armazenamento dele no aparelho. Na versão web, limpe os dados do site nas configurações do navegador.</li>
+<li><strong>Anúncios (Google):</strong> apague ou redefina o ID de publicidade (veja acima) e, se quiser, peça a exclusão ao Google pelas <a href="https://myaccount.google.com/data-and-privacy" rel="noopener">configurações de dados e privacidade</a> da sua conta ou pela <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener">Política de Privacidade do Google</a>.</li>
+<li><strong>Compras na loja:</strong> o histórico de compras da Apple e do Google fica com eles; peça em <a href="https://privacy.apple.com/" rel="noopener">privacy.apple.com</a> ou pela sua <a href="https://myaccount.google.com/data-and-privacy" rel="noopener">conta Google</a>.</li>
+<li><strong>Dados de compra na RevenueCat e qualquer outro pedido:</strong> mande um e-mail para o endereço de contato com o assunto <strong>“Excluir meus dados – Chutei”</strong>. Se você comprou algo, informe o número do pedido que está no recibo da loja (Apple: começa com “M”; Google Play: começa com “GPA.”). O pedido é feito à RevenueCat e você recebe a confirmação por e-mail em até 30 dias.</li>
+</ol>
+<p>O que pode continuar guardado: registros de vendas que a lei fiscal obriga a manter, sem os dados do que você fez no app. Apagar os dados <strong>não cancela</strong> a assinatura: cancele na loja antes.</p>
+<p>Mais detalhes na <a href="privacidade.html#retencao">Política de privacidade</a>.</p>
+<p class="meta">Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time> · Em vigor a partir desta data.</p>
+
+</main>
+<footer>
+  <nav aria-label="Rodapé"><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a><a href="suporte.html">Suporte</a><a href="legal.html">Todos os documentos</a></nav>
+  <p>Chutei · Última atualização: <time datetime="2026-11-28">28 de novembro de 2026</time></p>
+</footer>
+</div>
+</body>
+</html>

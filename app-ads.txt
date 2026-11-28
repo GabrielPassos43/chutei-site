@@ -1,0 +1,2 @@
+# app-ads.txt do Chutei (AdMob, conta pub-6642765825541382)
+google.com, pub-6642765825541382, DIRECT, f08c47fec0942fa0
