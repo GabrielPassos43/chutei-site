@@ -1,0 +1,115 @@
+{
+  "_leia": "Como editar: README.md nesta pasta. Mude sempre o atualizadoEm quando mexer aqui.",
+  "formato": 1,
+  "atualizadoEm": "2026-11-28T12:00:00-03:00",
+  "realities": [
+    {
+      "id": "a-fazenda-18",
+      "nome": "A Fazenda 18",
+      "descricao": "Famosos confinados numa fazenda. Toda semana a roça manda alguém pra casa.",
+      "canal": "Record",
+      "cor": "#E39B2D",
+      "temporada": 18,
+      "noAr": true,
+      "nomeDaRodada": "Roça",
+      "ilustrativo": true,
+      "elenco": [
+        { "id": "aurora", "nome": "Aurora" },
+        { "id": "benicio", "nome": "Benício" },
+        { "id": "celina", "nome": "Celina" },
+        { "id": "dante", "nome": "Dante" },
+        { "id": "estela", "nome": "Estela" },
+        { "id": "flavio", "nome": "Flávio" },
+        { "id": "gloria", "nome": "Glória" },
+        { "id": "heitor", "nome": "Heitor" },
+        { "id": "iara", "nome": "Iara" },
+        { "id": "joaquim", "nome": "Joaquim" },
+        { "id": "livia", "nome": "Lívia" },
+        { "id": "otavio", "nome": "Otávio" }
+      ],
+      "rodadas": [
+        { "numero": 1, "indicados": ["otavio", "livia", "joaquim"], "fechaEm": "2026-10-29T22:45:00-03:00", "saiu": "otavio" },
+        { "numero": 2, "indicados": ["joaquim", "iara", "celina"], "fechaEm": "2026-11-05T22:45:00-03:00", "saiu": "joaquim" },
+        { "numero": 3, "indicados": ["livia", "heitor", "estela"], "fechaEm": "2026-11-12T22:45:00-03:00", "saiu": "livia" },
+        { "numero": 4, "indicados": ["iara", "flavio", "benicio"], "fechaEm": "2026-11-19T22:45:00-03:00", "saiu": "iara" },
+        { "numero": 5, "indicados": ["heitor", "dante", "celina"], "fechaEm": "2026-11-26T22:45:00-03:00", "saiu": "heitor" },
+        { "numero": 6, "indicados": ["celina", "dante", "gloria"], "fechaEm": "2026-12-03T22:45:00-03:00", "saiu": null }
+      ]
+    },
+    {
+      "id": "corrida-das-blogueiras-8",
+      "nome": "Corrida das Blogueiras 8",
+      "descricao": "Competição de influenciadores no YouTube, com provas e júri a cada episódio.",
+      "canal": "YouTube",
+      "cor": "#8E5BE8",
+      "temporada": 8,
+      "noAr": true,
+      "nomeDaRodada": "Episódio",
+      "ilustrativo": true,
+      "elenco": [
+        { "id": "amora", "nome": "Amora" },
+        { "id": "bela", "nome": "Bela" },
+        { "id": "cacau", "nome": "Cacau" },
+        { "id": "dalila", "nome": "Dalila" },
+        { "id": "elis", "nome": "Elis" },
+        { "id": "flora", "nome": "Flora" },
+        { "id": "gigi", "nome": "Gigi" },
+        { "id": "hana", "nome": "Hana" },
+        { "id": "iris", "nome": "Íris" },
+        { "id": "jade", "nome": "Jade" },
+        { "id": "kira", "nome": "Kira" },
+        { "id": "luma", "nome": "Luma" }
+      ],
+      "rodadas": [
+        { "numero": 1, "indicados": ["luma", "kira"], "fechaEm": "2026-10-27T20:00:00-03:00", "saiu": "luma" },
+        { "numero": 2, "indicados": ["kira", "jade", "bela"], "fechaEm": "2026-11-03T20:00:00-03:00", "saiu": "kira" },
+        { "numero": 3, "indicados": ["jade", "hana"], "fechaEm": "2026-11-10T20:00:00-03:00", "saiu": "jade" },
+        { "numero": 4, "indicados": ["hana", "gigi", "amora"], "fechaEm": "2026-11-17T20:00:00-03:00", "saiu": "hana" },
+        { "numero": 5, "indicados": ["gigi", "dalila"], "fechaEm": "2026-11-24T20:00:00-03:00", "saiu": "gigi" },
+        { "numero": 6, "indicados": ["flora", "iris", "cacau"], "fechaEm": "2026-12-01T20:00:00-03:00", "saiu": null }
+      ]
+    },
+    {
+      "id": "bbb-27",
+      "nome": "BBB 27",
+      "descricao": "Confinamento, provas e paredão. A nova edição estreia em janeiro.",
+      "canal": "Globo",
+      "cor": "#3B7BF6",
+      "temporada": 27,
+      "noAr": false,
+      "estreia": "2027-01-11",
+      "nomeDaRodada": "Paredão",
+      "ilustrativo": false,
+      "elenco": [],
+      "rodadas": []
+    },
+    {
+      "id": "rancho-do-maia",
+      "nome": "Rancho do Maia",
+      "descricao": "O reality de Carlinhos Maia, transmitido ao vivo pelo Instagram.",
+      "canal": "Instagram",
+      "cor": "#D0603F",
+      "temporada": null,
+      "noAr": false,
+      "situacao": "Temporada 2026 encerrada",
+      "nomeDaRodada": "Eliminação",
+      "ilustrativo": false,
+      "elenco": [],
+      "rodadas": []
+    },
+    {
+      "id": "de-ferias-com-o-ex-brasil",
+      "nome": "De Férias com o Ex Brasil",
+      "descricao": "Ex-casais reunidos numa casa de praia, com DR, reencontro e muita fofoca.",
+      "canal": "MTV e Paramount+",
+      "cor": "#119C93",
+      "temporada": null,
+      "noAr": false,
+      "situacao": "Sem temporada nova anunciada",
+      "nomeDaRodada": "Eliminação",
+      "ilustrativo": false,
+      "elenco": [],
+      "rodadas": []
+    }
+  ]
+}

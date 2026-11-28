@@ -1,0 +1,2 @@
+# ads.txt do site do Chutei. Confira o publisher quando a conta do AdSense existir (se for outro, troque aqui).
+google.com, pub-6642765825541382, DIRECT, f08c47fec0942fa0

@@ -136,13 +136,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <ul>
 <li><strong>Perfil:</strong> o apelido e a cor do avatar que você escolher e os realities que você segue.</li>
 <li><strong>Palpites e placar:</strong> seus palpites, pontos, acertos, sequências e histórico.</li>
-<li><strong>Ligas:</strong> as ligas que você criou ou em que entrou, com nome e código. Nesta versão, as ligas e os rankings funcionam no próprio aparelho; não existe servidor que guarde ligas.</li>
 <li><strong>Preferências:</strong> por exemplo, se você quer receber avisos.</li>
+<li><strong>Cópia das rodadas:</strong> a última lista de realities, rodadas e resultados baixada do site, para o app funcionar sem internet.</li>
 <li><strong>Registro de uso local:</strong> os últimos 200 eventos de uso do app (por exemplo “abriu a rodada”), guardados só para diagnóstico no próprio aparelho. Não são enviados a ninguém.</li>
 <li><strong>Situação do Plus</strong> no aparelho.</li>
 </ul>
 <p>O Chutei <strong>não usa a sua localização</strong> (GPS) e não pede essa permissão.</p>
-<p><strong>Avisos:</strong> nesta versão, o Chutei guarda só a sua preferência (quer ou não quer avisos). Ele não registra o aparelho num servidor de notificações. Se um dia passar a enviar notificações por servidor, esta política será atualizada antes.</p>
+<p><strong>Avisos:</strong> nos apps para iPhone e Android, se você permitir, o Chutei agenda lembretes <strong>no próprio aparelho</strong> (1 hora antes de uma rodada fechar e no dia da estreia dos realities que você segue). Ele não registra o aparelho num servidor de notificações. Dá para desligar em Perfil ou nos ajustes do celular. Se um dia passar a enviar notificações por servidor, esta política será atualizada antes.</p>
 <p><strong>Quando você compartilha:</strong> os cards e textos que você compartilha vão pelo menu de compartilhar do sistema, para o app e as pessoas que você escolher. O Chutei não recebe uma cópia.</p>
 <p>Como esses dados não saem do aparelho, eles não ficam com o responsável pelo app. Quem controla é você: dá para apagar tudo a qualquer momento (seção 5).</p>
 
@@ -167,14 +167,17 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 <li>As lojas enviam ao responsável pelo app relatórios de vendas, que servem para fins contábeis e fiscais.</li>
 </ul>
 
+<h3>Rodadas e resultados</h3>
+<p>Para saber quais rodadas estão abertas e quem saiu, o app baixa um arquivo público do site do Chutei (chutei.site/conteudo/chutei.json). Esse pedido não leva nenhum dado seu: é só um download, como abrir uma página. Como em qualquer acesso a um site, o provedor que hospeda o arquivo trata o endereço IP e dados técnicos do aparelho para entregar o arquivo.</p>
+
 <h3>Este site</h3>
-<p>Estas páginas e a versão web do app ficam no Expo Hosting (650 Industries, Inc., EUA), que usa a Cloudflare. Para entregar as páginas e proteger o serviço, esses provedores tratam o endereço IP e os dados técnicos do navegador. Este site não usa cookies nem ferramentas de estatística.</p>
+<p>Estas páginas, a versão web do app e o arquivo de rodadas ficam no GitHub Pages (GitHub, Inc., EUA), em chutei.site, e também no Expo Hosting (650 Industries, Inc., EUA, que usa a Cloudflare), em chutei.expo.app. Para entregar as páginas e proteger o serviço, esses provedores tratam o endereço IP e os dados técnicos do navegador. Este site não usa cookies nem ferramentas de estatística.</p>
 
 <h3>O que o Chutei não faz</h3>
 <ul>
 <li>Não vende seus dados.</li>
 <li>Não usa ferramentas de estatística ou de rastreamento além do SDK de anúncios descrito acima.</li>
-<li>Não envia o que você digita (nome, nascimento, palpites, ligas) para nenhum servidor.</li>
+<li>Não envia o que você digita (apelido, palpites) para nenhum servidor.</li>
 </ul>
 
 <h2 id="bases">3. Finalidades e bases legais</h2>
@@ -203,7 +206,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
 
 <h2 id="retencao">5. Retenção e exclusão</h2>
 <ul>
-<li><strong>Dados no aparelho:</strong> ficam até você apagar. Use Perfil &gt; <strong>Zerar dados do app</strong>, que apaga perfil, palpites, pontos, ligas, preferências, registro de uso local e a situação do Plus guardada no aparelho. Desinstalar o app também apaga tudo. Na versão web, limpe os dados do site no navegador. Não existe cópia em outro lugar, então não dá para recuperar depois.</li>
+<li><strong>Dados no aparelho:</strong> ficam até você apagar. Use Perfil &gt; <strong>Zerar dados do app</strong>, que apaga perfil, palpites, pontos, avisos agendados, preferências, registro de uso local e a situação do Plus guardada no aparelho. Desinstalar o app também apaga tudo. Na versão web, limpe os dados do site no navegador. Não existe cópia em outro lugar, então não dá para recuperar depois.</li>
 <li><strong>Google (anúncios) e Apple/Google (pagamentos):</strong> guardam os dados pelos prazos das suas próprias políticas. Você pode apagar ou redefinir o ID de publicidade e pedir a exclusão direto a eles (veja o <a href="suporte.html#excluir-dados">passo a passo</a>).</li>
 <li><strong>RevenueCat:</strong> os dados da compra ficam enquanto forem necessários para manter a assinatura e restaurar compras. Você pode pedir a exclusão pelo e-mail de contato; o pedido é repassado à RevenueCat.</li>
 <li><strong>E-mails de suporte:</strong> ficam pelo tempo necessário para resolver o assunto e, depois, por até 12 meses, salvo obrigação legal de guardar por mais tempo.</li>
